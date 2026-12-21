@@ -55,3 +55,6 @@
 [submodule "asm330lhhx"]
 	path = asm330lhhx
 	url = https://github.com/STMicroelectronics/asm330lhhx-rs
+[submodule "iis3dwb10is"]
+	path = iis3dwb10is
+	url = https://github.com/STMicroelectronics/iis3dwb10is-rs
